@@ -13,10 +13,11 @@ toc: false
 
 Having a scanner with an Automatic Document Feeder (ADF) saves a lot of time, right up until you have to scan a stack of double-sided sheets on a single-sided ADF.
 
-The workaround is simple enough: scan all the front pages first into one multipage PDF, flip the stack over, and scan the back pages in reverse order into a second PDF. The annoying part is putting the two halves back together in the right sequence without manually shuffling pages every single time.
+The workaround is simple enough: scan all the front pages first into one multi page PDF, flip the stack over, and scan the back pages into a second PDF (with pages in reverse order). The annoying part is putting the two halves back together in the right sequence without manually shuffling pages every single time.
 
 This small utility scratches that exact itch. Select the PDF with the front pages and the PDF with the reversed back pages, and it interleaves them into a single, properly ordered PDF ready to save.
 
-Everything runs **100% client-side** in your browser — your PDFs are never uploaded to a server and never leave your machine, which makes it safe to use even with personal or sensitive documents.
+Everything runs **100% client-side** in your browser. Your PDF are never uploaded to a server and never leave your machine, which makes it safe to use even with personal or sensitive documents.
 
-- **Try it live:** [ADF Duplex PDF Merger](https://pdf-merger.pietromaggi.com/)
+- **Try it live:** [PDF Merger](https://pdf-merger.pietromaggi.com/)
+
