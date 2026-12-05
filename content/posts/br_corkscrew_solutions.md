@@ -1,6 +1,6 @@
 ---
 title: Reading Notes - CorkScrew Solutions
-summary: CorkScrew Solutions - Problem Solving With a **TWIST** - by Clarke Ching.</BR>An opinionated note-taking session with an interesting book.
+summary: CorkScrew Solutions - Problem Solving With a **TWIST** - by Clarke Ching. An opinionated note-taking session with an interesting book.
 date: 2021-04-11T13:00:00+02:00
 tags: [Book Review, Personal Improvement, Notes]
 draft: false

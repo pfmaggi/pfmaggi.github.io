@@ -17,16 +17,10 @@ If I have to define myself in a single phrase, I'm an *Extrovert Developer*.
 My passion for technology has always started from the same place: solving real
 problems, especially where software meets physical hardware. Over the years,
 that curiosity took me across the stack, from bare-metal embedded systems and
-RF/802.11 networking to backend services and mobile devices.
+RF/802.11 networking to back-end services and mobile devices.
 
 Early on, I found myself drawn to enterprise mobility: building practical
-software for dedicated devices that people actually rely on in the field, back
-when deploying a mobile solution meant flashing Windows Mobile "golden images"
-onto rugged hardware. Later, working with enterprise mobile platforms and rugged
-Android devices across EMEA (at Motorola Solutions and Zebra Technologies), I
-discovered the part of engineering I enjoy the most: digging into real-world
-problems, reading the source code when the docs fall short, and helping other
-developers make sense of complex systems.
+software for dedicated devices that people actually rely on in the field. Back then, deploying a mobile solution meant flashing Windows Mobile "golden images" onto rugged hardware. Later, I had the opportunity to work with enterprise mobile platforms and rugged Android devices across EMEA (at Motorola Solutions and Zebra Technologies). Here I discovered the part of engineering I enjoy the most: digging into real-world problems, reading the source code when the docs fall short, and helping other developers make sense of complex systems.
 
 That mix of hands-on mobile engineering and genuinely enjoying conversations
 with developers naturally pulled me into Developer Relations and public speaking
@@ -61,3 +55,7 @@ just want to say hi, feel free to send me an [email][0] or connect on
 [0]: mailto:blog@pietromaggi.com
 [1]: https://www.linkedin.com/in/pietromaggi
 [2]: https://x.com/pfmaggi
+
+<!-- Local Variables: -->
+<!-- jinx-local-words: "ThinkPads eInk png skipPostNav src toc" -->
+<!-- End: -->

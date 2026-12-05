@@ -1,0 +1,3 @@
+[tools]
+"github:sass/dart-sass" = { version = "1.108.2", asset_pattern = "dart-sass-*-linux-x64.tar.gz", bin_path = "dart-sass" }
+hugo-extended = "0.170.1"

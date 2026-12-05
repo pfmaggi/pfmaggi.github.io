@@ -1,6 +1,6 @@
 ---
 title: Reading Notes - Think Again
-summary: Think Again - the Power of Knowing What You Don't Know by Adam Grant.</BR>An opinionated note-taking session with an interesting book.
+summary: Think Again - the Power of Knowing What You Don't Know by Adam Grant. An opinionated note-taking session with an interesting book.
 date: 2021-03-20
 tags: [Book Review, Personal Improvement, Notes]
 draft: false

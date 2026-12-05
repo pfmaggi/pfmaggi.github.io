@@ -94,12 +94,10 @@ The second benefit is quite unique and, if you need to process a profile as soon
 
 Let's see which are the APis we're talking about:
 
-- [`void getInstanceAsync(EMDKManager.FEATURE_TYPE featureType, EMDKManager.StatusListener statusListener)`](https://techdocs.zebra.com/emdk-for-android/6-9/api/reference/com/symbol/emdk/EMDKManager.html#getInstanceAsync-com.symbol.emdk.EMDKManager.FEATURE_TYPE-com.symbol.emdk.EMDKManager.StatusListener-)
-<br>
-*This method is an asynchronous call and requests object instance for the specified feature type and object is returned through the status listener callback when the feature is initialized and ready to use.*
-- [`EMDKResults processProfileAsync(String profileName, ProfileManager.PROFILE_FLAG profileFlag, String[] extraData)`](https://techdocs.zebra.com/emdk-for-android/6-9/api/reference/com/symbol/emdk/ProfileManager.html#processProfileAsync-java.lang.String-com.symbol.emdk.ProfileManager.PROFILE_FLAG-java.lang.String:A-)
-<br>
-*Processes the given profile based on the data provided and the flag and return status of the request. This is an asynchronous method and result will be returned through the registered callback.*
+- [`void getInstanceAsync(EMDKManager.FEATURE_TYPE featureType, EMDKManager.StatusListener statusListener)`](https://techdocs.zebra.com/emdk-for-android/6-9/api/reference/com/symbol/emdk/EMDKManager.html#getInstanceAsync-com.symbol.emdk.EMDKManager.FEATURE_TYPE-com.symbol.emdk.EMDKManager.StatusListener-)  
+  *This method is an asynchronous call and requests object instance for the specified feature type and object is returned through the status listener callback when the feature is initialized and ready to use.*
+- [`EMDKResults processProfileAsync(String profileName, ProfileManager.PROFILE_FLAG profileFlag, String[] extraData)`](https://techdocs.zebra.com/emdk-for-android/6-9/api/reference/com/symbol/emdk/ProfileManager.html#processProfileAsync-java.lang.String-com.symbol.emdk.ProfileManager.PROFILE_FLAG-java.lang.String:A-)  
+  *Processes the given profile based on the data provided and the flag and return status of the request. This is an asynchronous method and result will be returned through the registered callback.*
 
 To use the `getInstanceAsync` we need to implement the `EMDKManager.StatusListener` interface, with an `onStatus` method.
 
