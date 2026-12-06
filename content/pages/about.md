@@ -37,7 +37,7 @@ scale.
 Whenever I find the time, I'm still tinkering: reviving old ThinkPads with
 Linux, wiring up a Raspberry Pi to an eInk display, experimenting with an
 Arduino, or building small web utilities (like [a client-side PDF
-merger](/projects/adf-pdf-merger/) for my single-sided scanner) to scratch an
+merger](/projects/pdf-merger/) for my single-sided scanner) to scratch an
 everyday itch.
 
 This site is where I collect those notes, [public talks](/pages/talks/), and
