@@ -1,4 +1,5 @@
 .DS_Store
 .hugo_build.lock
+.#.dir-locals.el
 /resources
 /public
