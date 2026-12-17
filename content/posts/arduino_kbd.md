@@ -338,17 +338,17 @@ $> sudo pacman -S dfu-programmer
 And then test the standard firmware, just to be sure that everything is working correctly.[^2]
 
 {{< highlight shell "linenos=table" >}}
-$> sudo dfu-programmer at90mega16u2 erase
-$> sudo dfu-programmer at90mega16u2 flash --debug 1 ./Arduino-usbserial-atmega16u2-Uno-Rev3.hex
-$> sudo dfu-programmer at90mega16u2 reset
+$> sudo dfu-programmer atmega16u2 erase
+$> sudo dfu-programmer atmega16u2 flash --debug 1 ./Arduino-usbserial-atmega16u2-Uno-Rev3.hex
+$> sudo dfu-programmer atmega16u2 reset
 {{</ highlight >}}
 
 If power cycling the USB connection the board can be seen correctly by the Arduino IDE, we are good to go to program the keyboard firmware:
 
 {{< highlight shell "linenos=table" >}}
-$> sudo dfu-programmer at90mega16u2 erase
-$> sudo dfu-programmer at90mega16u2 flash --debug 1 ./Arduino-keyboard-0.3.hex
-$> sudo dfu-programmer at90mega16u2 reset
+$> sudo dfu-programmer atmega16u2 erase
+$> sudo dfu-programmer atmega16u2 flash --debug 1 ./Arduino-keyboard-0.3.hex
+$> sudo dfu-programmer atmega16u2 reset
 {{</ highlight >}}
 
 Now we just have to connect the Arduino board with the iPad using the camera kit and be patient.
